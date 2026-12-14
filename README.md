@@ -1,5 +1,5 @@
 ## Objectif 
-
+# Courbes de croissance bactérienne
 L’objectif de ce projet est d’étudier la croissance bactérienne et de suivre son évolution au cours du temps.
 
 ## Description des données 
@@ -13,3 +13,7 @@ Nom : Elmeguenni lynda
 ## Licence 
 
 Ce projet est distribué sous la licence MIT.
+
+## Méthode
+
+Le taux de croissance est calculé sur la phase exponentielle.
